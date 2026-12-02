@@ -1,0 +1,10 @@
+C:\Users\BIPS\documents\visual studio 2010\Projects\Employee registration form R\Employee registration form R\obj\x86\Debug\Employee_registration_form_R.Form1.resources
+C:\Users\BIPS\documents\visual studio 2010\Projects\Employee registration form R\Employee registration form R\obj\x86\Debug\Employee_registration_form_R.Resources.resources
+C:\Users\BIPS\documents\visual studio 2010\Projects\Employee registration form R\Employee registration form R\obj\x86\Debug\Employee registration form R.vbproj.GenerateResource.Cache
+C:\Users\BIPS\documents\visual studio 2010\Projects\Employee registration form R\Employee registration form R\bin\Debug\Employee registration form R.exe
+C:\Users\BIPS\documents\visual studio 2010\Projects\Employee registration form R\Employee registration form R\bin\Debug\Employee registration form R.pdb
+C:\Users\BIPS\documents\visual studio 2010\Projects\Employee registration form R\Employee registration form R\bin\Debug\Employee registration form R.xml
+C:\Users\BIPS\documents\visual studio 2010\Projects\Employee registration form R\Employee registration form R\obj\x86\Debug\Employee registration form R.exe
+C:\Users\BIPS\documents\visual studio 2010\Projects\Employee registration form R\Employee registration form R\obj\x86\Debug\Employee registration form R.xml
+C:\Users\BIPS\documents\visual studio 2010\Projects\Employee registration form R\Employee registration form R\obj\x86\Debug\Employee registration form R.pdb
+C:\Users\BIPS\documents\visual studio 2010\Projects\Employee registration form R\Employee registration form R\obj\x86\Debug\Employee_registration_form_R.Form2.resources
